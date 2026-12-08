@@ -1,4 +1,4 @@
-# Crowdwave v2
+# Crowdwave
 
 **Send it early. Prove everyone has it. Open it together.**
 
