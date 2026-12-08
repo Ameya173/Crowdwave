@@ -173,12 +173,19 @@ Offline MiniLM: download the `Xenova/all-MiniLM-L6-v2` files into `client/public
 - Q&A is pseudonymous, not anonymous. Members who join after a key rotation cannot read files from older epochs.
 - Not a BitTorrent replacement and no background transfers on phones (browser limits).
 
-<img width="1217" height="866" alt="Screenshot 2026-12-08 172701" src="https://github.com/user-attachments/assets/f6698536-de08-4ae4-9409-6b4e8c0c3849" />
+## 10.Demo images of the project
 <img width="807" height="857" alt="image" src="https://github.com/user-attachments/assets/cd493912-a5c3-48f2-b572-d377a1c204a8" />
+
+<img width="1217" height="866" alt="Screenshot 2026-12-08 172701" src="https://github.com/user-attachments/assets/f6698536-de08-4ae4-9409-6b4e8c0c3849" />
+
 <img width="795" height="647" alt="image" src="https://github.com/user-attachments/assets/824d76cb-e7be-4bea-9a1a-b8a544038a96" />
+
 <img width="1072" height="757" alt="image" src="https://github.com/user-attachments/assets/eb2fca2c-ea8d-463f-a526-e8fbc466d8df" />
+
 <img width="1072" height="837" alt="image" src="https://github.com/user-attachments/assets/b4edbbb8-7332-4f97-8e41-77394c0a061c" />
+
 <img width="552" height="797" alt="image" src="https://github.com/user-attachments/assets/eafc5697-f4d9-4ca2-8912-82647fb49e39" />
+
 <img width="811" height="857" alt="image" src="https://github.com/user-attachments/assets/92c55412-bcc0-4193-b059-fa3489fdd1a4" />
 
 
